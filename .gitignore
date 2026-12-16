@@ -1,0 +1,15 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Private database export and uploaded user images
+/database/drug.sql
+/uploads/*
+!/uploads/.gitkeep
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
